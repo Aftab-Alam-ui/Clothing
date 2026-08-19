@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+#root {
+  font-family: 'Inter', sans-serif;
+  font-optical-sizing: auto;
+  font-size: normal;
+}
+body {
+  overflow-x: hidden;
+  background-color: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+html,
+body,
+#root {
+  height: 100%;
+  overflow-x: hidden;
+}
